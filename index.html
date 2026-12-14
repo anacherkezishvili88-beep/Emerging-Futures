@@ -1,90 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dedamitsa</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@300&family=Spectral:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#000;--ink:#d8ceb4;--dim:color-mix(in srgb,#d8ceb4 52%,transparent);--moss:#6c7650;--line:color-mix(in srgb,#d8ceb4 9%,transparent)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.65 "Spectral",Georgia,serif;overflow-x:clip}
-img,video{display:block;max-width:100%}
-.ln{display:block;height:8px;background:var(--line);margin:14px 0}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dedamitsa</title>
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@300&family=Spectral:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+
+  <!-- styles -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<style>
-.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;background:#000}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,#000)}
-.entry{position:absolute;z-index:1;left:max(5vw,16px);bottom:clamp(28px,5vw,56px);right:max(5vw,16px);max-width:400px}
-.hw{margin:0;font:300 clamp(32px,4vw,48px)/1.15 "Noto Serif Georgian","Sylfaen",serif}
-.pr{margin:6px 0 0;font-size:16px;color:var(--dim)}
-.pr i{color:var(--ink)}
-.senses{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:0 18px;font-size:16px}
-.senses b{font-weight:300;color:var(--moss);margin-right:5px}
-.etym{margin:8px 0 0;font-size:14px;font-style:italic;color:var(--dim)}
-.etym span{font:normal 300 14px "Noto Serif Georgian","Sylfaen",serif;color:var(--ink)}
-</style>
-<header class="hero">
-  <!-- YOUR ENVIRONMENT: replace media/env.mp4 with your own recording from TouchDesigner -->
-  <video src="media/env.mp4" autoplay muted loop playsinline preload="auto"></video>
-  <div class="entry">
-    <h1 class="hw" lang="ka">დედამიწა</h1>
-    <p class="pr"><i>de·da·mi·tsa</i>, noun</p>
-    <ol class="senses">
-      <li><b>1</b>earth</li>
-      <li><b>2</b>mother-earth</li>
-      <li><b>3</b>mother-ground</li>
-    </ol>
-    <p class="etym">from <span lang="ka">დედა</span> deda, mother, and <span lang="ka">მიწა</span> mitsa, ground</p>
-  </div>
-</header>
+  <!-- ===== main video ===== -->
+  <header class="hero">
+    <!-- i might replace this main video --> 
+    <video src="media/env.mp4" autoplay muted loop playsinline preload="auto"></video>
 
-<style>
-.flow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,2vw,28px);row-gap:clamp(48px,9vw,140px);padding:clamp(72px,12vw,180px) max(5vw,16px)}
-.t{grid-column:2/span 5}
-.t2{grid-column:9/span 4;align-self:end}
-.s1{grid-column:1/span 8}
-.s2{grid-column:5/span 8}
-.s3{grid-column:1/span 6;align-self:start}
-.s4{grid-column:7/span 6;align-self:end}
-.s5{grid-column:2/span 9}
-.s6{grid-column:4/span 9}
-.s7{grid-column:1/span 7}
-.v{grid-column:1/-1}
-.flow figure{margin:0}
-.flow img,.flow video{width:100%;height:auto;background:#0a0a08}
-.flow .cap{display:block;width:40%;height:6px;margin:12px 0 0}
-.flow figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:var(--dim)}
-.flow p{margin:0 0 1.1em;max-width:34em}
-@media(max-width:700px){.flow>*{grid-column:1/-1!important}}
-</style>
-<main class="flow">
-  <!-- ABOUT: your text goes here -->
-  <div class="t"><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln" style="width:62%"></span></div>
-  <!-- PROCESS, in order. Each caption replaces its line -->
-  <figure class="s1"><video src="media/splat.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="ln cap"></span></figure>
-  <div class="t2"><span class="ln"></span><span class="ln"></span><span class="ln" style="width:48%"></span></div>
-  <figure class="s2"><img src="media/p1.jpg" alt="Gaussian splat of the forest open in TouchDesigner"><span class="ln cap"></span></figure>
-  <figure class="s7"><img src="media/p1b.jpg" alt="The forest as a point cloud in TouchDesigner, a tree on a mound of roots, before the babies"><span class="ln cap"></span></figure>
-  <figure class="s3"><img src="media/p2.jpg" alt="The point-cloud forest in TouchDesigner with the first root baby glowing at a tree base"><span class="ln cap"></span></figure>
-  <figure class="s4"><img src="media/p4.jpg" alt="Camera view down onto the forest floor with the babies scattered among the roots"><span class="ln cap"></span></figure>
-  <figure class="s5"><img src="media/p3.jpg" alt="The TouchDesigner network with twelve baby geometry nodes placed across the forest"><span class="ln cap"></span></figure>
-  <figure class="s6"><img src="media/p5.jpg" alt="Close view of breathing root babies on the forest floor, with the Movie File Out node"><span class="ln cap"></span></figure>
-  <!-- OVERHEAD VIDEO -->
-  <figure class="v"><video src="media/aerial.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="ln cap"></span></figure>
-</main>
+    <div class="entry">
+      <h1 class="headword" lang="ka">დედამიწა</h1>
+      <p class="pronunciation"><i>de·da·mi·tsa</i>, noun</p>
+      <ol class="senses">
+        <li><b>1</b>earth</li>
+        <li><b>Literal Translation:</b>mother-earth; mother-ground</li>
+      </ol>
+      <p class="etymology" > < span lang="ka">დედა</span> - deda - mother; and <span lang="ka">მიწა</span> - mitsa - ground</p>
+    </div>
+  </header>
 
-<style>
-footer{padding:0 max(5vw,16px) 48px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer .ln{width:120px;height:6px;margin:0}
-</style>
-<!-- FOOTER: your name on the left, contact on the right -->
-<footer><span class="ln"></span><span class="ln" style="width:80px"></span></footer>
+
+  <!-- ===== MAIN: text, process images and videos ===== -->
+  <main class="flow">
+
+    <!-- ABOUT: replace these lines with your text, e.g. <p>your text</p> -->
+    <div class="about">
+      <span class="ln"></span>
+      <span class="ln"></span>
+      <span class="ln"></span>
+      <span class="ln"></span>
+      <span class="ln"></span>
+      <span class="ln" style="width:62%"></span>
+    </div>
+
+    <!-- PROCESS, in order. To add a caption, replace <span class="ln cap"></span>
+         with <figcaption>your caption</figcaption> -->
+
+    <figure class="splat">
+      <video src="media/splat.mp4" autoplay muted loop playsinline preload="metadata"></video>
+      <span class="ln cap"></span>
+    </figure>
+
+    <!-- SIDE NOTE: a short bit of text next to the splat video -->
+    <div class="side-note">
+      <span class="ln"></span>
+      <span class="ln"></span>
+      <span class="ln" style="width:48%"></span>
+    </div>
+
+    <figure class="first-splat">
+      <img src="media/p1.jpg" alt="Gaussian splat of the forest open in TouchDesigner">
+      <span class="ln cap"></span>
+    </figure>
+
+    <figure class="bare-forest">
+      <img src="media/p1b.jpg" alt="The forest as a point cloud in TouchDesigner, a tree on a mound of roots, before the babies">
+      <span class="ln cap"></span>
+    </figure>
+
+    <figure class="first-baby">
+      <img src="media/p2.jpg" alt="The point-cloud forest in TouchDesigner with the first root baby glowing at a tree base">
+      <span class="ln cap"></span>
+    </figure>
+
+    <figure class="from-above">
+      <img src="media/p4.jpg" alt="Camera view down onto the forest floor with the babies scattered among the roots">
+      <span class="ln cap"></span>
+    </figure>
+
+    <figure class="network">
+      <img src="media/p3.jpg" alt="The TouchDesigner network with twelve baby geometry nodes placed across the forest">
+      <span class="ln cap"></span>
+    </figure>
+
+    <figure class="breathing">
+      <img src="media/p5.jpg" alt="Close view of breathing root babies on the forest floor, with the Movie File Out node">
+      <span class="ln cap"></span>
+    </figure>
+
+    <!-- OVERHEAD VIDEO the last one-->
+    <figure class="overhead">
+      <video src="media/aerial.mp4" autoplay muted loop playsinline preload="metadata"></video>
+      <span class="ln cap"></span>
+    </figure>
+
+  </main>
+
 </body>
 </html>
