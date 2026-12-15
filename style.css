@@ -31,15 +31,6 @@ video {
   max-width: 100%;
 }
 
-/* faint line that stands in for text */
-.ln {
-  display: block;
-  height: 8px;
-  background: var(--line);
-  margin: 14px 0;
-}
-
-
 /*  main video  */
 
 .hero {
@@ -107,7 +98,7 @@ video {
 .senses b {
   font-weight: 300;
   color: var(--moss);
-  margin-right: 5px;
+  margin-right: 6px;
 }
 
 /* from დედა deda, mother, and მიწა mitsa, ground */
@@ -150,6 +141,16 @@ video {
   max-width: 34em;
 }
 
+.flow p:last-child {
+  margin-bottom: 0;
+}
+
+/* the smaller note beside the splat video */
+.side-note p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
 .flow figcaption {
   margin-top: 12px;
   font-size: 14px;
@@ -157,15 +158,8 @@ video {
   color: var(--dim);
 }
 
-/* placeholder line under each image */
-.flow .cap {
-  width: 40%;
-  height: 6px;
-  margin: 12px 0 0;
-}
-
 /* where each block sits on the 12-column grid */
-.about        { grid-column: 2 / span 5; }
+.about        { grid-column: 2 / span 7; }
 .side-note    { grid-column: 9 / span 4; align-self: end; }
 .splat        { grid-column: 1 / span 8; }
 .first-splat  { grid-column: 5 / span 8; }
