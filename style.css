@@ -122,7 +122,7 @@ video {
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: clamp(12px, 2vw, 28px);
   row-gap: clamp(48px, 9vw, 140px);
-  padding: clamp(72px, 12vw, 180px) max(5vw, 16px);
+  padding: clamp(40px, 5vw, 72px) max(5vw, 16px) clamp(72px, 12vw, 180px);
 }
 
 .flow figure {
@@ -145,6 +145,11 @@ video {
   margin-bottom: 0;
 }
 
+/* about text: one wide block right under the video */
+.about p {
+  max-width: none;
+}
+
 /* the smaller note beside the splat video */
 .side-note p {
   font-size: 16px;
@@ -159,7 +164,7 @@ video {
 }
 
 /* where each block sits on the 12-column grid */
-.about        { grid-column: 2 / span 7; }
+.about        { grid-column: 1 / -1; }
 .side-note    { grid-column: 9 / span 4; align-self: end; }
 .splat        { grid-column: 1 / span 8; }
 .first-splat  { grid-column: 5 / span 8; }
